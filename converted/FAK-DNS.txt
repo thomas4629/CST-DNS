@@ -1,118 +1,6 @@
 https://doh.pub/dns-query
 h3://t387439041.666.66a.net/dns-query/pure
 https://doh.18bit.cn/dns-query
-[/265.com/]tls://1.12.12.12 https://doh.360.cn
-[/2mdn-cn.net/]tls://1.12.12.12 https://doh.360.cn
-[/2mdn.net/]tls://1.12.12.12 https://doh.360.cn
-[/admob-cn.com/]tls://1.12.12.12 https://doh.360.cn
-[/adservice.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/app-analytics-services.com/]tls://1.12.12.12 https://doh.360.cn
-[/app-measurement-cn.com/]tls://1.12.12.12 https://doh.360.cn
-[/app-measurement.com/]tls://1.12.12.12 https://doh.360.cn
-[/apps5.oingo.com/]tls://1.12.12.12 https://doh.360.cn
-[/avail.googleflights.net/]tls://1.12.12.12 https://doh.360.cn
-[/beacons.gcp.gvt2.com/]tls://1.12.12.12 https://doh.360.cn
-[/beacons.gvt2.com/]tls://1.12.12.12 https://doh.360.cn
-[/beacons2.gvt2.com/]tls://1.12.12.12 https://doh.360.cn
-[/beacons3.gvt2.com/]tls://1.12.12.12 https://doh.360.cn
-[/c.admob.com/]tls://1.12.12.12 https://doh.360.cn
-[/c.android.clients.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/c.pki.goog/]tls://1.12.12.12 https://doh.360.cn
-[/cache-management-prod.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/cache.pack.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/checkin.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
-[/clickserve.cc-dt.com/]tls://1.12.12.12 https://doh.360.cn
-[/clickserve.dartsearch.net/]tls://1.12.12.12 https://doh.360.cn
-[/clickserver.googleads.com/]tls://1.12.12.12 https://doh.360.cn
-[/clientservices.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
-[/cn.widevine.com/]tls://1.12.12.12 https://doh.360.cn
-[/connectivitycheck.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
-[/crashlyticsreports-pa.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
-[/crl.pki.goog/]tls://1.12.12.12 https://doh.360.cn
-[/csi.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
-[/dartsearch-cn.net/]tls://1.12.12.12 https://doh.360.cn
-[/dg-meta.video.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/dl.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/dl.l.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/doubleclick-cn.net/]tls://1.12.12.12 https://doh.360.cn
-[/doubleclick.net/]tls://1.12.12.12 https://doh.360.cn
-[/download.mlcc.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/download.tensorflow.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/firebase-settings.crashlytics.com/]tls://1.12.12.12 https://doh.360.cn
-[/fontfiles.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
-[/fonts.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
-[/fonts.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
-[/g0.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
-[/g1.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
-[/g2.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
-[/g3.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
-[/gonglchuangl.net/]tls://1.12.12.12 https://doh.360.cn
-[/gongyichuangyi.net/]tls://1.12.12.12 https://doh.360.cn
-[/google-analytics-cn.com/]tls://1.12.12.12 https://doh.360.cn
-[/google-analytics.com/]tls://1.12.12.12 https://doh.360.cn
-[/googleadservices-cn.com/]tls://1.12.12.12 https://doh.360.cn
-[/googleadservices.com/]tls://1.12.12.12 https://doh.360.cn
-[/googleanalytics.com/]tls://1.12.12.12 https://doh.360.cn
-[/googleapis-cn.com/]tls://1.12.12.12 https://doh.360.cn
-[/googleapps-cn.com/]tls://1.12.12.12 https://doh.360.cn
-[/googleflights-cn.net/]tls://1.12.12.12 https://doh.360.cn
-[/googleoptimize-cn.com/]tls://1.12.12.12 https://doh.360.cn
-[/googleoptimize.com/]tls://1.12.12.12 https://doh.360.cn
-[/googlesyndication-cn.com/]tls://1.12.12.12 https://doh.360.cn
-[/googlesyndication.com/]tls://1.12.12.12 https://doh.360.cn
-[/googletagmanager-cn.com/]tls://1.12.12.12 https://doh.360.cn
-[/googletagmanager.com/]tls://1.12.12.12 https://doh.360.cn
-[/googletagservices-cn.com/]tls://1.12.12.12 https://doh.360.cn
-[/googletagservices.com/]tls://1.12.12.12 https://doh.360.cn
-[/googletraveladservices-cn.com/]tls://1.12.12.12 https://doh.360.cn
-[/googletraveladservices.com/]tls://1.12.12.12 https://doh.360.cn
-[/googlevads-cn.com/]tls://1.12.12.12 https://doh.360.cn
-[/gstatic-cn.com/]tls://1.12.12.12 https://doh.360.cn
-[/gstaticadssl.l.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/gtm.oasisfeng.com/]tls://1.12.12.12 https://doh.360.cn
-[/gvt1-cn.com/]tls://1.12.12.12 https://doh.360.cn
-[/gvt2-cn.com/]tls://1.12.12.12 https://doh.360.cn
-[/imasdk.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
-[/ocsp.pki.goog/]tls://1.12.12.12 https://doh.360.cn
-[/pagead-googlehosted.l.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/performanceparameters.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
-[/pki-goog.l.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/prod-controlbe.floonet.goog/]tls://1.12.12.12 https://doh.360.cn
-[/prod-databe.floonet.goog/]tls://1.12.12.12 https://doh.360.cn
-[/prod.databe.floonet.goog/]tls://1.12.12.12 https://doh.360.cn
-[/qiao-cn.com/]tls://1.12.12.12 https://doh.360.cn
-[/qpx.googleflights.net/]tls://1.12.12.12 https://doh.360.cn
-[/recaptcha-cn.net/]tls://1.12.12.12 https://doh.360.cn
-[/recaptcha.net/]tls://1.12.12.12 https://doh.360.cn
-[/redirector.bdn.dev/]tls://1.12.12.12 https://doh.360.cn
-[/redirector.c.chat.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/redirector.c.mail.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/redirector.c.pack.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/redirector.c.play.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/redirector.c.youtubeeducation.com/]tls://1.12.12.12 https://doh.360.cn
-[/redirector.gcpcdn.gvt1.com/]tls://1.12.12.12 https://doh.360.cn
-[/redirector.gvt1.com/]tls://1.12.12.12 https://doh.360.cn
-[/redirector.offline-maps.gvt1.com/]tls://1.12.12.12 https://doh.360.cn
-[/redirector.snap.gvt1.com/]tls://1.12.12.12 https://doh.360.cn
-[/redirector.xn--ngstr-lra8j.com/]tls://1.12.12.12 https://doh.360.cn
-[/safebrowsing-cache.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/safebrowsing.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
-[/service.urchin.com/]tls://1.12.12.12 https://doh.360.cn
-[/ssl-google-analytics.l.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/ssl.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
-[/staging-controlbe.floonet.goog/]tls://1.12.12.12 https://doh.360.cn
-[/staging-databe.floonet.goog/]tls://1.12.12.12 https://doh.360.cn
-[/staging.databe.floonet.goog/]tls://1.12.12.12 https://doh.360.cn
-[/tac.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
-[/tools.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/update.crashlytics.com/]tls://1.12.12.12 https://doh.360.cn
-[/update.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
-[/wear.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
-[/www-google-analytics.l.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/www-googletagmanager.l.google.com/]tls://1.12.12.12 https://doh.360.cn
-[/www.destinationurl.com/]tls://1.12.12.12 https://doh.360.cn
-[/www.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
-[/www.pxcc.com/]tls://1.12.12.12 https://doh.360.cn
 [/0.xn--czrs0t/]tls://1.12.12.12 https://doh.360.cn
 [/0.xn--unup4y/]tls://1.12.12.12 https://doh.360.cn
 [/0.zone/]tls://1.12.12.12 https://doh.360.cn
@@ -283,7 +171,6 @@ https://doh.18bit.cn/dns-query
 [/01d55251a10241.beer/]tls://1.12.12.12 https://doh.360.cn
 [/01dou.com/]tls://1.12.12.12 https://doh.360.cn
 [/01f438bf710301.beer/]tls://1.12.12.12 https://doh.360.cn
-[/01ffa63e710261.beer/]tls://1.12.12.12 https://doh.360.cn
 [/01home.com/]tls://1.12.12.12 https://doh.360.cn
 [/01hour.com/]tls://1.12.12.12 https://doh.360.cn
 [/01hr.com/]tls://1.12.12.12 https://doh.360.cn
@@ -493,7 +380,6 @@ https://doh.18bit.cn/dns-query
 [/03241119.xyz/]tls://1.12.12.12 https://doh.360.cn
 [/03256.xin/]tls://1.12.12.12 https://doh.360.cn
 [/0328.com/]tls://1.12.12.12 https://doh.360.cn
-[/032ab0b0a10292.beer/]tls://1.12.12.12 https://doh.360.cn
 [/033.com/]tls://1.12.12.12 https://doh.360.cn
 [/033033.com/]tls://1.12.12.12 https://doh.360.cn
 [/0333.xin/]tls://1.12.12.12 https://doh.360.cn
@@ -1005,7 +891,6 @@ https://doh.18bit.cn/dns-query
 [/09aag016266.xin/]tls://1.12.12.12 https://doh.360.cn
 [/09b3045664731d42.com/]tls://1.12.12.12 https://doh.360.cn
 [/09e12x16370.xin/]tls://1.12.12.12 https://doh.360.cn
-[/09ea354bd9542ba7.com/]tls://1.12.12.12 https://doh.360.cn
 [/09game.com/]tls://1.12.12.12 https://doh.360.cn
 [/09izf.com/]tls://1.12.12.12 https://doh.360.cn
 [/09lc5d12399.xin/]tls://1.12.12.12 https://doh.360.cn
@@ -1278,7 +1163,6 @@ https://doh.18bit.cn/dns-query
 [/100tv.com/]tls://1.12.12.12 https://doh.360.cn
 [/100txy.com/]tls://1.12.12.12 https://doh.360.cn
 [/100vr.com/]tls://1.12.12.12 https://doh.360.cn
-[/100web.store/]tls://1.12.12.12 https://doh.360.cn
 [/100weidu.com/]tls://1.12.12.12 https://doh.360.cn
 [/100wsanguo.com/]tls://1.12.12.12 https://doh.360.cn
 [/100xhs.com/]tls://1.12.12.12 https://doh.360.cn
@@ -1694,7 +1578,6 @@ https://doh.18bit.cn/dns-query
 [/127z.com/]tls://1.12.12.12 https://doh.360.cn
 [/128456.com/]tls://1.12.12.12 https://doh.360.cn
 [/1288.tv/]tls://1.12.12.12 https://doh.360.cn
-[/128d3a16610271.beer/]tls://1.12.12.12 https://doh.360.cn
 [/128qd.com/]tls://1.12.12.12 https://doh.360.cn
 [/128sy.com/]tls://1.12.12.12 https://doh.360.cn
 [/128uu.com/]tls://1.12.12.12 https://doh.360.cn
@@ -1886,6 +1769,7 @@ https://doh.18bit.cn/dns-query
 [/15scsc.com/]tls://1.12.12.12 https://doh.360.cn
 [/15sn.com/]tls://1.12.12.12 https://doh.360.cn
 [/15tianqi.com/]tls://1.12.12.12 https://doh.360.cn
+[/15tqj.com/]tls://1.12.12.12 https://doh.360.cn
 [/15tqw.com/]tls://1.12.12.12 https://doh.360.cn
 [/15wkd6i45lq3.com/]tls://1.12.12.12 https://doh.360.cn
 [/15xdd.com/]tls://1.12.12.12 https://doh.360.cn
@@ -2042,7 +1926,6 @@ https://doh.18bit.cn/dns-query
 [/16sucai.com/]tls://1.12.12.12 https://doh.360.cn
 [/16type.com/]tls://1.12.12.12 https://doh.360.cn
 [/16tz.com/]tls://1.12.12.12 https://doh.360.cn
-[/16wl.cc/]tls://1.12.12.12 https://doh.360.cn
 [/16xx8.com/]tls://1.12.12.12 https://doh.360.cn
 [/170.com/]tls://1.12.12.12 https://doh.360.cn
 [/17025.org/]tls://1.12.12.12 https://doh.360.cn
@@ -2469,7 +2352,6 @@ https://doh.18bit.cn/dns-query
 [/19799.com/]tls://1.12.12.12 https://doh.360.cn
 [/198274.com/]tls://1.12.12.12 https://doh.360.cn
 [/198358.com/]tls://1.12.12.12 https://doh.360.cn
-[/19840423.com/]tls://1.12.12.12 https://doh.360.cn
 [/198434.com/]tls://1.12.12.12 https://doh.360.cn
 [/198503.xyz/]tls://1.12.12.12 https://doh.360.cn
 [/198526.com/]tls://1.12.12.12 https://doh.360.cn
@@ -3231,7 +3113,6 @@ https://doh.18bit.cn/dns-query
 [/29nh.com/]tls://1.12.12.12 https://doh.360.cn
 [/29wjns.com/]tls://1.12.12.12 https://doh.360.cn
 [/29xf.com/]tls://1.12.12.12 https://doh.360.cn
-[/2a965464310251.beer/]tls://1.12.12.12 https://doh.360.cn
 [/2agi.net/]tls://1.12.12.12 https://doh.360.cn
 [/2ai2.com/]tls://1.12.12.12 https://doh.360.cn
 [/2amu.com/]tls://1.12.12.12 https://doh.360.cn
@@ -3281,7 +3162,6 @@ https://doh.18bit.cn/dns-query
 [/2f.com/]tls://1.12.12.12 https://doh.360.cn
 [/2f24ad2dc10261.beer/]tls://1.12.12.12 https://doh.360.cn
 [/2fa.vip/]tls://1.12.12.12 https://doh.360.cn
-[/2fda37d4c10292.beer/]tls://1.12.12.12 https://doh.360.cn
 [/2gdt.com/]tls://1.12.12.12 https://doh.360.cn
 [/2gei.com/]tls://1.12.12.12 https://doh.360.cn
 [/2google.com/]tls://1.12.12.12 https://doh.360.cn
@@ -3391,7 +3271,6 @@ https://doh.18bit.cn/dns-query
 [/301mba.com/]tls://1.12.12.12 https://doh.360.cn
 [/301pk.com/]tls://1.12.12.12 https://doh.360.cn
 [/3023.com/]tls://1.12.12.12 https://doh.360.cn
-[/30583a8b910261.beer/]tls://1.12.12.12 https://doh.360.cn
 [/306t.com/]tls://1.12.12.12 https://doh.360.cn
 [/308.tv/]tls://1.12.12.12 https://doh.360.cn
 [/3099.net/]tls://1.12.12.12 https://doh.360.cn
@@ -3647,7 +3526,6 @@ https://doh.18bit.cn/dns-query
 [/33trip.com/]tls://1.12.12.12 https://doh.360.cn
 [/33yq.com/]tls://1.12.12.12 https://doh.360.cn
 [/34.com/]tls://1.12.12.12 https://doh.360.cn
-[/3419e2cbf10261.beer/]tls://1.12.12.12 https://doh.360.cn
 [/342200.com/]tls://1.12.12.12 https://doh.360.cn
 [/34347.com/]tls://1.12.12.12 https://doh.360.cn
 [/345123.xyz/]tls://1.12.12.12 https://doh.360.cn
@@ -4143,7 +4021,6 @@ https://doh.18bit.cn/dns-query
 [/3937.com/]tls://1.12.12.12 https://doh.360.cn
 [/3939339.com/]tls://1.12.12.12 https://doh.360.cn
 [/3949006e510272.beer/]tls://1.12.12.12 https://doh.360.cn
-[/39507037133f.icu/]tls://1.12.12.12 https://doh.360.cn
 [/39655.com/]tls://1.12.12.12 https://doh.360.cn
 [/3975.com/]tls://1.12.12.12 https://doh.360.cn
 [/3975ad.com/]tls://1.12.12.12 https://doh.360.cn
@@ -4187,7 +4064,6 @@ https://doh.18bit.cn/dns-query
 [/3apz.com/]tls://1.12.12.12 https://doh.360.cn
 [/3avox.com/]tls://1.12.12.12 https://doh.360.cn
 [/3b13795054e3ac5a.com/]tls://1.12.12.12 https://doh.360.cn
-[/3b1aj.info/]tls://1.12.12.12 https://doh.360.cn
 [/3b1bm3f.shop/]tls://1.12.12.12 https://doh.360.cn
 [/3b1bvrwc.info/]tls://1.12.12.12 https://doh.360.cn
 [/3b1fcl.info/]tls://1.12.12.12 https://doh.360.cn
@@ -4256,11 +4132,9 @@ https://doh.18bit.cn/dns-query
 [/3e306b2a010272.beer/]tls://1.12.12.12 https://doh.360.cn
 [/3e38c7206c1beb1a.com/]tls://1.12.12.12 https://doh.360.cn
 [/3e5da509e10271.beer/]tls://1.12.12.12 https://doh.360.cn
-[/3ec933de211031.beer/]tls://1.12.12.12 https://doh.360.cn
 [/3echemical.com/]tls://1.12.12.12 https://doh.360.cn
 [/3edns.com/]tls://1.12.12.12 https://doh.360.cn
 [/3edu.net/]tls://1.12.12.12 https://doh.360.cn
-[/3efda91b710311.beer/]tls://1.12.12.12 https://doh.360.cn
 [/3elife.net/]tls://1.12.12.12 https://doh.360.cn
 [/3etimes.com/]tls://1.12.12.12 https://doh.360.cn
 [/3eyes.org/]tls://1.12.12.12 https://doh.360.cn
@@ -4511,7 +4385,6 @@ https://doh.18bit.cn/dns-query
 [/413cd5ac210291.beer/]tls://1.12.12.12 https://doh.360.cn
 [/413xkyd.com/]tls://1.12.12.12 https://doh.360.cn
 [/416548ebbf96c1b9.com/]tls://1.12.12.12 https://doh.360.cn
-[/41739b0aa10301.beer/]tls://1.12.12.12 https://doh.360.cn
 [/417628.org/]tls://1.12.12.12 https://doh.360.cn
 [/4177.com/]tls://1.12.12.12 https://doh.360.cn
 [/41818.net/]tls://1.12.12.12 https://doh.360.cn
@@ -4672,7 +4545,6 @@ https://doh.18bit.cn/dns-query
 [/47819.com/]tls://1.12.12.12 https://doh.360.cn
 [/478bc6c1c10301.beer/]tls://1.12.12.12 https://doh.360.cn
 [/47964154c11021.beer/]tls://1.12.12.12 https://doh.360.cn
-[/479d8573510301.beer/]tls://1.12.12.12 https://doh.360.cn
 [/47daili.com/]tls://1.12.12.12 https://doh.360.cn
 [/47gs.com/]tls://1.12.12.12 https://doh.360.cn
 [/47rq.com/]tls://1.12.12.12 https://doh.360.cn
@@ -4743,7 +4615,6 @@ https://doh.18bit.cn/dns-query
 [/4cnzz.com/]tls://1.12.12.12 https://doh.360.cn
 [/4cun.com/]tls://1.12.12.12 https://doh.360.cn
 [/4d2bc4d7311031.beer/]tls://1.12.12.12 https://doh.360.cn
-[/4d458710811011.beer/]tls://1.12.12.12 https://doh.360.cn
 [/4d64c7aff11031.beer/]tls://1.12.12.12 https://doh.360.cn
 [/4dai.com/]tls://1.12.12.12 https://doh.360.cn
 [/4db.com/]tls://1.12.12.12 https://doh.360.cn
@@ -6277,7 +6148,6 @@ https://doh.18bit.cn/dns-query
 [/59yx.com/]tls://1.12.12.12 https://doh.360.cn
 [/5a1eacf0110241.beer/]tls://1.12.12.12 https://doh.360.cn
 [/5a8.org/]tls://1.12.12.12 https://doh.360.cn
-[/5a828d12510272.beer/]tls://1.12.12.12 https://doh.360.cn
 [/5a8878b99c8f9160.com/]tls://1.12.12.12 https://doh.360.cn
 [/5a8a3d1d111021.beer/]tls://1.12.12.12 https://doh.360.cn
 [/5aa212657a354b3e.com/]tls://1.12.12.12 https://doh.360.cn
@@ -6396,7 +6266,6 @@ https://doh.18bit.cn/dns-query
 [/5iidea.com/]tls://1.12.12.12 https://doh.360.cn
 [/5ijk.net/]tls://1.12.12.12 https://doh.360.cn
 [/5ikang.com/]tls://1.12.12.12 https://doh.360.cn
-[/5iliao.com/]tls://1.12.12.12 https://doh.360.cn
 [/5ilr.com/]tls://1.12.12.12 https://doh.360.cn
 [/5iluying.com/]tls://1.12.12.12 https://doh.360.cn
 [/5imeishi.com/]tls://1.12.12.12 https://doh.360.cn
@@ -6844,7 +6713,6 @@ https://doh.18bit.cn/dns-query
 [/66zhuang.com/]tls://1.12.12.12 https://doh.360.cn
 [/67.com/]tls://1.12.12.12 https://doh.360.cn
 [/67017.com/]tls://1.12.12.12 https://doh.360.cn
-[/670e13a8f11042.beer/]tls://1.12.12.12 https://doh.360.cn
 [/6711.com/]tls://1.12.12.12 https://doh.360.cn
 [/6711img.com/]tls://1.12.12.12 https://doh.360.cn
 [/672m1z9ogj.world/]tls://1.12.12.12 https://doh.360.cn
@@ -6977,7 +6845,6 @@ https://doh.18bit.cn/dns-query
 [/6dan.com/]tls://1.12.12.12 https://doh.360.cn
 [/6dbx.com/]tls://1.12.12.12 https://doh.360.cn
 [/6dcg.com/]tls://1.12.12.12 https://doh.360.cn
-[/6de7eb04410311.beer/]tls://1.12.12.12 https://doh.360.cn
 [/6dfefa7039812445.com/]tls://1.12.12.12 https://doh.360.cn
 [/6diy.com/]tls://1.12.12.12 https://doh.360.cn
 [/6ds.me/]tls://1.12.12.12 https://doh.360.cn
@@ -7453,7 +7320,6 @@ https://doh.18bit.cn/dns-query
 [/7997v.com/]tls://1.12.12.12 https://doh.360.cn
 [/79999.net/]tls://1.12.12.12 https://doh.360.cn
 [/79abc.com/]tls://1.12.12.12 https://doh.360.cn
-[/79bb57f37108d1b9.com/]tls://1.12.12.12 https://doh.360.cn
 [/79f9bf9e410292.beer/]tls://1.12.12.12 https://doh.360.cn
 [/79tao.com/]tls://1.12.12.12 https://doh.360.cn
 [/79yougame.com/]tls://1.12.12.12 https://doh.360.cn
@@ -7483,7 +7349,6 @@ https://doh.18bit.cn/dns-query
 [/7d5y.com/]tls://1.12.12.12 https://doh.360.cn
 [/7d604703e1023.beer/]tls://1.12.12.12 https://doh.360.cn
 [/7dah8.com/]tls://1.12.12.12 https://doh.360.cn
-[/7dc0d8dad10281.beer/]tls://1.12.12.12 https://doh.360.cn
 [/7dc20a92cc1da04d.com/]tls://1.12.12.12 https://doh.360.cn
 [/7didc.com/]tls://1.12.12.12 https://doh.360.cn
 [/7do.net/]tls://1.12.12.12 https://doh.360.cn
@@ -7650,11 +7515,9 @@ https://doh.18bit.cn/dns-query
 [/804c3f72a13dad45.com/]tls://1.12.12.12 https://doh.360.cn
 [/805481.com/]tls://1.12.12.12 https://doh.360.cn
 [/80585.com/]tls://1.12.12.12 https://doh.360.cn
-[/805a8702410281.beer/]tls://1.12.12.12 https://doh.360.cn
 [/8065f8f0f10261.beer/]tls://1.12.12.12 https://doh.360.cn
 [/807.com/]tls://1.12.12.12 https://doh.360.cn
 [/807d286522a4a453.com/]tls://1.12.12.12 https://doh.360.cn
-[/807df2a0610272.beer/]tls://1.12.12.12 https://doh.360.cn
 [/80800.vip/]tls://1.12.12.12 https://doh.360.cn
 [/8080bl.com/]tls://1.12.12.12 https://doh.360.cn
 [/8080i.com/]tls://1.12.12.12 https://doh.360.cn
@@ -7760,7 +7623,6 @@ https://doh.18bit.cn/dns-query
 [/82250856.com/]tls://1.12.12.12 https://doh.360.cn
 [/822644.com/]tls://1.12.12.12 https://doh.360.cn
 [/8228.tv/]tls://1.12.12.12 https://doh.360.cn
-[/823238fa910271.beer/]tls://1.12.12.12 https://doh.360.cn
 [/82335966.com/]tls://1.12.12.12 https://doh.360.cn
 [/8254ce48211021.beer/]tls://1.12.12.12 https://doh.360.cn
 [/8264.com/]tls://1.12.12.12 https://doh.360.cn
@@ -7776,7 +7638,6 @@ https://doh.18bit.cn/dns-query
 [/82920.com/]tls://1.12.12.12 https://doh.360.cn
 [/8295099d311031.beer/]tls://1.12.12.12 https://doh.360.cn
 [/82987977.com/]tls://1.12.12.12 https://doh.360.cn
-[/82d5d0e4f10291.beer/]tls://1.12.12.12 https://doh.360.cn
 [/82e0dd98d1edbbb1.com/]tls://1.12.12.12 https://doh.360.cn
 [/82flex.com/]tls://1.12.12.12 https://doh.360.cn
 [/82ip.com/]tls://1.12.12.12 https://doh.360.cn
@@ -7964,7 +7825,6 @@ https://doh.18bit.cn/dns-query
 [/8821.com/]tls://1.12.12.12 https://doh.360.cn
 [/8822304.com/]tls://1.12.12.12 https://doh.360.cn
 [/88239001.com/]tls://1.12.12.12 https://doh.360.cn
-[/8825.com/]tls://1.12.12.12 https://doh.360.cn
 [/88303887.com/]tls://1.12.12.12 https://doh.360.cn
 [/8831.app/]tls://1.12.12.12 https://doh.360.cn
 [/8831398.com/]tls://1.12.12.12 https://doh.360.cn
@@ -8023,7 +7883,6 @@ https://doh.18bit.cn/dns-query
 [/88996api.cloud/]tls://1.12.12.12 https://doh.360.cn
 [/8899yyy.vip/]tls://1.12.12.12 https://doh.360.cn
 [/889d9745511021.beer/]tls://1.12.12.12 https://doh.360.cn
-[/88adb49761022.beer/]tls://1.12.12.12 https://doh.360.cn
 [/88bank.com/]tls://1.12.12.12 https://doh.360.cn
 [/88bx.com/]tls://1.12.12.12 https://doh.360.cn
 [/88caijing.com/]tls://1.12.12.12 https://doh.360.cn
@@ -8549,7 +8408,6 @@ https://doh.18bit.cn/dns-query
 [/939394.xyz/]tls://1.12.12.12 https://doh.360.cn
 [/939397.vet/]tls://1.12.12.12 https://doh.360.cn
 [/93966.com/]tls://1.12.12.12 https://doh.360.cn
-[/93e8209f610272.beer/]tls://1.12.12.12 https://doh.360.cn
 [/93eu.com/]tls://1.12.12.12 https://doh.360.cn
 [/93fbf3a7f10281.beer/]tls://1.12.12.12 https://doh.360.cn
 [/93hdw9.com/]tls://1.12.12.12 https://doh.360.cn
@@ -8879,7 +8737,6 @@ https://doh.18bit.cn/dns-query
 [/991kang.com/]tls://1.12.12.12 https://doh.360.cn
 [/991quka.com/]tls://1.12.12.12 https://doh.360.cn
 [/9928.tv/]tls://1.12.12.12 https://doh.360.cn
-[/99357b59811012.beer/]tls://1.12.12.12 https://doh.360.cn
 [/9939.com/]tls://1.12.12.12 https://doh.360.cn
 [/993937.com/]tls://1.12.12.12 https://doh.360.cn
 [/99394.com/]tls://1.12.12.12 https://doh.360.cn
@@ -9354,7 +9211,6 @@ https://doh.18bit.cn/dns-query
 [/abe-sz.com/]tls://1.12.12.12 https://doh.360.cn
 [/abe-tech.com/]tls://1.12.12.12 https://doh.360.cn
 [/abeacon.com/]tls://1.12.12.12 https://doh.360.cn
-[/abef6142010291.beer/]tls://1.12.12.12 https://doh.360.cn
 [/abesmoke.com/]tls://1.12.12.12 https://doh.360.cn
 [/abhouses.com/]tls://1.12.12.12 https://doh.360.cn
 [/abiechina.com/]tls://1.12.12.12 https://doh.360.cn
@@ -10211,6 +10067,7 @@ https://doh.18bit.cn/dns-query
 [/aibookba.com/]tls://1.12.12.12 https://doh.360.cn
 [/aibreeno.com/]tls://1.12.12.12 https://doh.360.cn
 [/aibrm.com/]tls://1.12.12.12 https://doh.360.cn
+[/aibsd.com/]tls://1.12.12.12 https://doh.360.cn
 [/aibwz.asia/]tls://1.12.12.12 https://doh.360.cn
 [/aic707.com/]tls://1.12.12.12 https://doh.360.cn
 [/aicai.com/]tls://1.12.12.12 https://doh.360.cn
@@ -12672,7 +12529,6 @@ https://doh.18bit.cn/dns-query
 [/aunload.com/]tls://1.12.12.12 https://doh.360.cn
 [/auoda.net/]tls://1.12.12.12 https://doh.360.cn
 [/auok.run/]tls://1.12.12.12 https://doh.360.cn
-[/auozzjs.lol/]tls://1.12.12.12 https://doh.360.cn
 [/aupu.net/]tls://1.12.12.12 https://doh.360.cn
 [/aura-el.com/]tls://1.12.12.12 https://doh.360.cn
 [/auroapi.com/]tls://1.12.12.12 https://doh.360.cn
@@ -13013,7 +12869,6 @@ https://doh.18bit.cn/dns-query
 [/axhimalayancc.com/]tls://1.12.12.12 https://doh.360.cn
 [/axhub.im/]tls://1.12.12.12 https://doh.360.cn
 [/axiang.com/]tls://1.12.12.12 https://doh.360.cn
-[/axiba66.com/]tls://1.12.12.12 https://doh.360.cn
 [/axilone-shunhua.com/]tls://1.12.12.12 https://doh.360.cn
 [/axinsur.com/]tls://1.12.12.12 https://doh.360.cn
 [/axisfluid.com/]tls://1.12.12.12 https://doh.360.cn
@@ -13151,7 +13006,6 @@ https://doh.18bit.cn/dns-query
 [/b.biz/]tls://1.12.12.12 https://doh.360.cn
 [/b.c2r.ts.cdn.office.net/]tls://1.12.12.12 https://doh.360.cn
 [/b01.net/]tls://1.12.12.12 https://doh.360.cn
-[/b041e427810281.beer/]tls://1.12.12.12 https://doh.360.cn
 [/b07cceaf011012.beer/]tls://1.12.12.12 https://doh.360.cn
 [/b08.com/]tls://1.12.12.12 https://doh.360.cn
 [/b082392de1024.beer/]tls://1.12.12.12 https://doh.360.cn
@@ -13161,7 +13015,6 @@ https://doh.18bit.cn/dns-query
 [/b230756fa1114.beer/]tls://1.12.12.12 https://doh.360.cn
 [/b262a49751023.beer/]tls://1.12.12.12 https://doh.360.cn
 [/b287f400810291.beer/]tls://1.12.12.12 https://doh.360.cn
-[/b29f45a5b10271.beer/]tls://1.12.12.12 https://doh.360.cn
 [/b2b-builder.com/]tls://1.12.12.12 https://doh.360.cn
 [/b2b.biz/]tls://1.12.12.12 https://doh.360.cn
 [/b2b123.com/]tls://1.12.12.12 https://doh.360.cn
@@ -13220,7 +13073,6 @@ https://doh.18bit.cn/dns-query
 [/b9127b1b510292.beer/]tls://1.12.12.12 https://doh.360.cn
 [/b93a0ccdfcd1d26c.com/]tls://1.12.12.12 https://doh.360.cn
 [/b93df4bea4666064.com/]tls://1.12.12.12 https://doh.360.cn
-[/b963aae3c10272.beer/]tls://1.12.12.12 https://doh.360.cn
 [/b9a3e87f01023.beer/]tls://1.12.12.12 https://doh.360.cn
 [/b9ad.com/]tls://1.12.12.12 https://doh.360.cn
 [/b9bdc7d62dfb0e5e.com/]tls://1.12.12.12 https://doh.360.cn
@@ -13233,7 +13085,6 @@ https://doh.18bit.cn/dns-query
 [/baae91ac810311.beer/]tls://1.12.12.12 https://doh.360.cn
 [/baalchina.net/]tls://1.12.12.12 https://doh.360.cn
 [/baba-blog.com/]tls://1.12.12.12 https://doh.360.cn
-[/baba12.com/]tls://1.12.12.12 https://doh.360.cn
 [/bababian.com/]tls://1.12.12.12 https://doh.360.cn
 [/bababus.com/]tls://1.12.12.12 https://doh.360.cn
 [/babai.cc/]tls://1.12.12.12 https://doh.360.cn
@@ -13296,7 +13147,6 @@ https://doh.18bit.cn/dns-query
 [/bafangjuhe.com/]tls://1.12.12.12 https://doh.360.cn
 [/bafangwy.com/]tls://1.12.12.12 https://doh.360.cn
 [/baful.net/]tls://1.12.12.12 https://doh.360.cn
-[/bagb2b.com/]tls://1.12.12.12 https://doh.360.cn
 [/bagevent.com/]tls://1.12.12.12 https://doh.360.cn
 [/bags163.com/]tls://1.12.12.12 https://doh.360.cn
 [/bagsnet.com/]tls://1.12.12.12 https://doh.360.cn
@@ -14638,7 +14488,6 @@ https://doh.18bit.cn/dns-query
 [/bengbeng.com/]tls://1.12.12.12 https://doh.360.cn
 [/bengbufan.com/]tls://1.12.12.12 https://doh.360.cn
 [/bengden.com/]tls://1.12.12.12 https://doh.360.cn
-[/bengfa.biz/]tls://1.12.12.12 https://doh.360.cn
 [/benghuai.com/]tls://1.12.12.12 https://doh.360.cn
 [/bengku.com/]tls://1.12.12.12 https://doh.360.cn
 [/bengou.com/]tls://1.12.12.12 https://doh.360.cn
@@ -14752,7 +14601,6 @@ https://doh.18bit.cn/dns-query
 [/bestgo.com/]tls://1.12.12.12 https://doh.360.cn
 [/besthairextensions.com/]tls://1.12.12.12 https://doh.360.cn
 [/besthub.tech/]tls://1.12.12.12 https://doh.360.cn
-[/besticity.com/]tls://1.12.12.12 https://doh.360.cn
 [/bestincapi.com/]tls://1.12.12.12 https://doh.360.cn
 [/bestincapp.com/]tls://1.12.12.12 https://doh.360.cn
 [/bestjy.net/]tls://1.12.12.12 https://doh.360.cn
@@ -15985,7 +15833,6 @@ https://doh.18bit.cn/dns-query
 [/bjsftzxyjhyy.com/]tls://1.12.12.12 https://doh.360.cn
 [/bjsgzgs.com/]tls://1.12.12.12 https://doh.360.cn
 [/bjshaet.com/]tls://1.12.12.12 https://doh.360.cn
-[/bjshdjy.com/]tls://1.12.12.12 https://doh.360.cn
 [/bjsheng.com/]tls://1.12.12.12 https://doh.360.cn
 [/bjshgzzxh.com/]tls://1.12.12.12 https://doh.360.cn
 [/bjshowinfilm.com/]tls://1.12.12.12 https://doh.360.cn
@@ -17116,7 +16963,6 @@ https://doh.18bit.cn/dns-query
 [/btten.com/]tls://1.12.12.12 https://doh.360.cn
 [/bttiantang.cc/]tls://1.12.12.12 https://doh.360.cn
 [/bttiantang.com/]tls://1.12.12.12 https://doh.360.cn
-[/btttg.com/]tls://1.12.12.12 https://doh.360.cn
 [/bttzy.com/]tls://1.12.12.12 https://doh.360.cn
 [/btv.org/]tls://1.12.12.12 https://doh.360.cn
 [/btv2011.com/]tls://1.12.12.12 https://doh.360.cn
@@ -17394,7 +17240,6 @@ https://doh.18bit.cn/dns-query
 [/byfunds.com/]tls://1.12.12.12 https://doh.360.cn
 [/bygamesdk.com/]tls://1.12.12.12 https://doh.360.cn
 [/bygpu.com/]tls://1.12.12.12 https://doh.360.cn
-[/bygqlsj.xyz/]tls://1.12.12.12 https://doh.360.cn
 [/byguitar.com/]tls://1.12.12.12 https://doh.360.cn
 [/bygw.net/]tls://1.12.12.12 https://doh.360.cn
 [/byhao.net/]tls://1.12.12.12 https://doh.360.cn
@@ -17641,7 +17486,6 @@ https://doh.18bit.cn/dns-query
 [/c-ame.com/]tls://1.12.12.12 https://doh.360.cn
 [/c-banner.com/]tls://1.12.12.12 https://doh.360.cn
 [/c-c.com/]tls://1.12.12.12 https://doh.360.cn
-[/c-canyin.com/]tls://1.12.12.12 https://doh.360.cn
 [/c-china.com/]tls://1.12.12.12 https://doh.360.cn
 [/c-cpp.com/]tls://1.12.12.12 https://doh.360.cn
 [/c-ctrip.com/]tls://1.12.12.12 https://doh.360.cn
@@ -18425,7 +18269,6 @@ https://doh.18bit.cn/dns-query
 [/ccatnet.com/]tls://1.12.12.12 https://doh.360.cn
 [/ccawz.com/]tls://1.12.12.12 https://doh.360.cn
 [/ccb.com/]tls://1.12.12.12 https://doh.360.cn
-[/ccbb6be551024.beer/]tls://1.12.12.12 https://doh.360.cn
 [/ccbcos.com/]tls://1.12.12.12 https://doh.360.cn
 [/ccbec-shenzhen.com/]tls://1.12.12.12 https://doh.360.cn
 [/ccbecexpo.com/]tls://1.12.12.12 https://doh.360.cn
@@ -18751,7 +18594,6 @@ https://doh.18bit.cn/dns-query
 [/ccwcw.com/]tls://1.12.12.12 https://doh.360.cn
 [/ccwcyw.com/]tls://1.12.12.12 https://doh.360.cn
 [/ccwhz.com/]tls://1.12.12.12 https://doh.360.cn
-[/ccwifi.cc/]tls://1.12.12.12 https://doh.360.cn
 [/ccwl.net/]tls://1.12.12.12 https://doh.360.cn
 [/ccwonline.com/]tls://1.12.12.12 https://doh.360.cn
 [/ccwonline.net/]tls://1.12.12.12 https://doh.360.cn
@@ -20838,7 +20680,6 @@ https://doh.18bit.cn/dns-query
 [/chinaeve.com/]tls://1.12.12.12 https://doh.360.cn
 [/chinaexpo365.com/]tls://1.12.12.12 https://doh.360.cn
 [/chinaexpressair.com/]tls://1.12.12.12 https://doh.360.cn
-[/chinafa.org/]tls://1.12.12.12 https://doh.360.cn
 [/chinafangxing.com/]tls://1.12.12.12 https://doh.360.cn
 [/chinafarad.com/]tls://1.12.12.12 https://doh.360.cn
 [/chinafarmernet.com/]tls://1.12.12.12 https://doh.360.cn
@@ -24094,7 +23935,6 @@ https://doh.18bit.cn/dns-query
 [/coocent.net/]tls://1.12.12.12 https://doh.360.cn
 [/coodesker.com/]tls://1.12.12.12 https://doh.360.cn
 [/coodir.com/]tls://1.12.12.12 https://doh.360.cn
-[/coodove.com/]tls://1.12.12.12 https://doh.360.cn
 [/coofandy.com/]tls://1.12.12.12 https://doh.360.cn
 [/coofans.com/]tls://1.12.12.12 https://doh.360.cn
 [/cooffee.net/]tls://1.12.12.12 https://doh.360.cn
@@ -26288,7 +26128,6 @@ https://doh.18bit.cn/dns-query
 [/d5xs.net/]tls://1.12.12.12 https://doh.360.cn
 [/d65d6.com/]tls://1.12.12.12 https://doh.360.cn
 [/d6861213910261.beer/]tls://1.12.12.12 https://doh.360.cn
-[/d7585a05210281.beer/]tls://1.12.12.12 https://doh.360.cn
 [/d777.com/]tls://1.12.12.12 https://doh.360.cn
 [/d7e29629277.luxe/]tls://1.12.12.12 https://doh.360.cn
 [/d7vg.com/]tls://1.12.12.12 https://doh.360.cn
@@ -26699,7 +26538,6 @@ https://doh.18bit.cn/dns-query
 [/danming-ic.com/]tls://1.12.12.12 https://doh.360.cn
 [/danmo.com/]tls://1.12.12.12 https://doh.360.cn
 [/danmofun.com/]tls://1.12.12.12 https://doh.360.cn
-[/danmoshui.com/]tls://1.12.12.12 https://doh.360.cn
 [/danmu.com/]tls://1.12.12.12 https://doh.360.cn
 [/danniao.com/]tls://1.12.12.12 https://doh.360.cn
 [/danotest.com/]tls://1.12.12.12 https://doh.360.cn
@@ -27103,7 +26941,6 @@ https://doh.18bit.cn/dns-query
 [/dbankcloud.ru/]tls://1.12.12.12 https://doh.360.cn
 [/dbankedge.asia/]tls://1.12.12.12 https://doh.360.cn
 [/dbankedge.net/]tls://1.12.12.12 https://doh.360.cn
-[/dbanote.com/]tls://1.12.12.12 https://doh.360.cn
 [/dbaobao.com/]tls://1.12.12.12 https://doh.360.cn
 [/dbatmb.com/]tls://1.12.12.12 https://doh.360.cn
 [/dbbqb.com/]tls://1.12.12.12 https://doh.360.cn
@@ -29742,7 +29579,6 @@ https://doh.18bit.cn/dns-query
 [/duchina.com/]tls://1.12.12.12 https://doh.360.cn
 [/dudong.com/]tls://1.12.12.12 https://doh.360.cn
 [/dudongsheji.com/]tls://1.12.12.12 https://doh.360.cn
-[/duduaa.com/]tls://1.12.12.12 https://doh.360.cn
 [/dudubashi.com/]tls://1.12.12.12 https://doh.360.cn
 [/dudujb.com/]tls://1.12.12.12 https://doh.360.cn
 [/duduji.com/]tls://1.12.12.12 https://doh.360.cn
@@ -30442,7 +30278,6 @@ https://doh.18bit.cn/dns-query
 [/e763.com/]tls://1.12.12.12 https://doh.360.cn
 [/e77b0ff1f10241.beer/]tls://1.12.12.12 https://doh.360.cn
 [/e7890.com/]tls://1.12.12.12 https://doh.360.cn
-[/e7ba7566e10291.beer/]tls://1.12.12.12 https://doh.360.cn
 [/e7cc97fab56d13b6.com/]tls://1.12.12.12 https://doh.360.cn
 [/e7cn.net/]tls://1.12.12.12 https://doh.360.cn
 [/e7e6.net/]tls://1.12.12.12 https://doh.360.cn
@@ -30452,7 +30287,6 @@ https://doh.18bit.cn/dns-query
 [/e7wan.com/]tls://1.12.12.12 https://doh.360.cn
 [/e7wei.com/]tls://1.12.12.12 https://doh.360.cn
 [/e7z.net/]tls://1.12.12.12 https://doh.360.cn
-[/e8034d5ac1022.beer/]tls://1.12.12.12 https://doh.360.cn
 [/e80bf18e978d9e37.com/]tls://1.12.12.12 https://doh.360.cn
 [/e81fd4b49ca5e6a4.com/]tls://1.12.12.12 https://doh.360.cn
 [/e836g.com/]tls://1.12.12.12 https://doh.360.cn
@@ -30682,7 +30516,6 @@ https://doh.18bit.cn/dns-query
 [/ebaoquan.org/]tls://1.12.12.12 https://doh.360.cn
 [/ebaotech.com/]tls://1.12.12.12 https://doh.360.cn
 [/ebasset.com/]tls://1.12.12.12 https://doh.360.cn
-[/ebbcb476210291.beer/]tls://1.12.12.12 https://doh.360.cn
 [/ebchina.com/]tls://1.12.12.12 https://doh.360.cn
 [/ebchinatech.com/]tls://1.12.12.12 https://doh.360.cn
 [/ebcjmc.com/]tls://1.12.12.12 https://doh.360.cn
@@ -32528,7 +32361,6 @@ https://doh.18bit.cn/dns-query
 [/f315.cc/]tls://1.12.12.12 https://doh.360.cn
 [/f3322.net/]tls://1.12.12.12 https://doh.360.cn
 [/f3322.org/]tls://1.12.12.12 https://doh.360.cn
-[/f33eb245b1022.beer/]tls://1.12.12.12 https://doh.360.cn
 [/f397350c0958109e.com/]tls://1.12.12.12 https://doh.360.cn
 [/f40ca6aa911042.beer/]tls://1.12.12.12 https://doh.360.cn
 [/f419a55f61023.beer/]tls://1.12.12.12 https://doh.360.cn
@@ -32549,7 +32381,6 @@ https://doh.18bit.cn/dns-query
 [/f5gh.com/]tls://1.12.12.12 https://doh.360.cn
 [/f5sd.com/]tls://1.12.12.12 https://doh.360.cn
 [/f5yx.com/]tls://1.12.12.12 https://doh.360.cn
-[/f69a662cb11031.beer/]tls://1.12.12.12 https://doh.360.cn
 [/f6c62f7ab11031.beer/]tls://1.12.12.12 https://doh.360.cn
 [/f6yc.com/]tls://1.12.12.12 https://doh.360.cn
 [/f704204fa11021.beer/]tls://1.12.12.12 https://doh.360.cn
@@ -33825,7 +33656,6 @@ https://doh.18bit.cn/dns-query
 [/fishing-sinkers.com/]tls://1.12.12.12 https://doh.360.cn
 [/fishingjoy.com/]tls://1.12.12.12 https://doh.360.cn
 [/fishingmarkets.com/]tls://1.12.12.12 https://doh.360.cn
-[/fishings.biz/]tls://1.12.12.12 https://doh.360.cn
 [/fishlee.net/]tls://1.12.12.12 https://doh.360.cn
 [/fishmobi.com/]tls://1.12.12.12 https://doh.360.cn
 [/fishqc.org/]tls://1.12.12.12 https://doh.360.cn
@@ -37609,7 +37439,6 @@ https://doh.18bit.cn/dns-query
 [/gogoauc.com/]tls://1.12.12.12 https://doh.360.cn
 [/gogocn.com/]tls://1.12.12.12 https://doh.360.cn
 [/gogofly.com/]tls://1.12.12.12 https://doh.360.cn
-[/gogolinux.com/]tls://1.12.12.12 https://doh.360.cn
 [/gogooffer.com/]tls://1.12.12.12 https://doh.360.cn
 [/gogoqq.com/]tls://1.12.12.12 https://doh.360.cn
 [/gogoup.com/]tls://1.12.12.12 https://doh.360.cn
@@ -39256,7 +39085,6 @@ https://doh.18bit.cn/dns-query
 [/gxcsfc.com/]tls://1.12.12.12 https://doh.360.cn
 [/gxcskj.com/]tls://1.12.12.12 https://doh.360.cn
 [/gxcsmed.com/]tls://1.12.12.12 https://doh.360.cn
-[/gxcsmx.com/]tls://1.12.12.12 https://doh.360.cn
 [/gxcsycj.com/]tls://1.12.12.12 https://doh.360.cn
 [/gxcsypm.com/]tls://1.12.12.12 https://doh.360.cn
 [/gxcszm.com/]tls://1.12.12.12 https://doh.360.cn
@@ -40386,7 +40214,6 @@ https://doh.18bit.cn/dns-query
 [/gxty.ltd/]tls://1.12.12.12 https://doh.360.cn
 [/gxtydt.com/]tls://1.12.12.12 https://doh.360.cn
 [/gxtydzqy.com/]tls://1.12.12.12 https://doh.360.cn
-[/gxtyjc.com/]tls://1.12.12.12 https://doh.360.cn
 [/gxtykj.com/]tls://1.12.12.12 https://doh.360.cn
 [/gxtyw.com/]tls://1.12.12.12 https://doh.360.cn
 [/gxtywj.com/]tls://1.12.12.12 https://doh.360.cn
@@ -41783,6 +41610,7 @@ https://doh.18bit.cn/dns-query
 [/haishuokj.com/]tls://1.12.12.12 https://doh.360.cn
 [/haishuu.com/]tls://1.12.12.12 https://doh.360.cn
 [/haita.io/]tls://1.12.12.12 https://doh.360.cn
+[/haita.tv/]tls://1.12.12.12 https://doh.360.cn
 [/haitaibrowser.com/]tls://1.12.12.12 https://doh.360.cn
 [/haitaichina.com/]tls://1.12.12.12 https://doh.360.cn
 [/haitakuajing.com/]tls://1.12.12.12 https://doh.360.cn
@@ -43246,7 +43074,6 @@ https://doh.18bit.cn/dns-query
 [/hebbc.org/]tls://1.12.12.12 https://doh.360.cn
 [/hebbr.com/]tls://1.12.12.12 https://doh.360.cn
 [/hebca.com/]tls://1.12.12.12 https://doh.360.cn
-[/hebcar.com/]tls://1.12.12.12 https://doh.360.cn
 [/hebecc.com/]tls://1.12.12.12 https://doh.360.cn
 [/hebeeb.com/]tls://1.12.12.12 https://doh.360.cn
 [/hebei.cm/]tls://1.12.12.12 https://doh.360.cn
@@ -43477,6 +43304,7 @@ https://doh.18bit.cn/dns-query
 [/hellogithub.com/]tls://1.12.12.12 https://doh.360.cn
 [/hellogitlab.com/]tls://1.12.12.12 https://doh.360.cn
 [/helloglobal.com/]tls://1.12.12.12 https://doh.360.cn
+[/hellogroup.com/]tls://1.12.12.12 https://doh.360.cn
 [/hellogroup.vip/]tls://1.12.12.12 https://doh.360.cn
 [/hellogslb.com/]tls://1.12.12.12 https://doh.360.cn
 [/hellohuohu.com/]tls://1.12.12.12 https://doh.360.cn
@@ -44274,7 +44102,6 @@ https://doh.18bit.cn/dns-query
 [/hintsnet.com/]tls://1.12.12.12 https://doh.360.cn
 [/hiocloud.com/]tls://1.12.12.12 https://doh.360.cn
 [/hiofd.com/]tls://1.12.12.12 https://doh.360.cn
-[/hiosu.com/]tls://1.12.12.12 https://doh.360.cn
 [/hiparking.com/]tls://1.12.12.12 https://doh.360.cn
 [/hipc123.com/]tls://1.12.12.12 https://doh.360.cn
 [/hipcam.net/]tls://1.12.12.12 https://doh.360.cn
@@ -44892,7 +44719,6 @@ https://doh.18bit.cn/dns-query
 [/hnlbdl.com/]tls://1.12.12.12 https://doh.360.cn
 [/hnlens.com/]tls://1.12.12.12 https://doh.360.cn
 [/hnliangku.com/]tls://1.12.12.12 https://doh.360.cn
-[/hnlipu.com/]tls://1.12.12.12 https://doh.360.cn
 [/hnlshm.com/]tls://1.12.12.12 https://doh.360.cn
 [/hnltcw.com/]tls://1.12.12.12 https://doh.360.cn
 [/hnlxq.com/]tls://1.12.12.12 https://doh.360.cn
@@ -50668,7 +50494,6 @@ https://doh.18bit.cn/dns-query
 [/itelecloud.com/]tls://1.12.12.12 https://doh.360.cn
 [/itensoft.com/]tls://1.12.12.12 https://doh.360.cn
 [/iter168.com/]tls://1.12.12.12 https://doh.360.cn
-[/itest.info/]tls://1.12.12.12 https://doh.360.cn
 [/itetc.org/]tls://1.12.12.12 https://doh.360.cn
 [/itexamprep.com/]tls://1.12.12.12 https://doh.360.cn
 [/iteye.com/]tls://1.12.12.12 https://doh.360.cn
@@ -51002,7 +50827,6 @@ https://doh.18bit.cn/dns-query
 [/iydsj.com/]tls://1.12.12.12 https://doh.360.cn
 [/iydu.net/]tls://1.12.12.12 https://doh.360.cn
 [/iyemao.cc/]tls://1.12.12.12 https://doh.360.cn
-[/iyeren.com/]tls://1.12.12.12 https://doh.360.cn
 [/iyiji.com/]tls://1.12.12.12 https://doh.360.cn
 [/iyincaishijiao.com/]tls://1.12.12.12 https://doh.360.cn
 [/iyingdi.com/]tls://1.12.12.12 https://doh.360.cn
@@ -52187,7 +52011,6 @@ https://doh.18bit.cn/dns-query
 [/jiaoyu361.com/]tls://1.12.12.12 https://doh.360.cn
 [/jiaoyuangroup.com/]tls://1.12.12.12 https://doh.360.cn
 [/jiaoyumao.com/]tls://1.12.12.12 https://doh.360.cn
-[/jiaoyundiandongmen.com/]tls://1.12.12.12 https://doh.360.cn
 [/jiaoyunw.com/]tls://1.12.12.12 https://doh.360.cn
 [/jiaoyuwo.com/]tls://1.12.12.12 https://doh.360.cn
 [/jiaoyuzhan.net/]tls://1.12.12.12 https://doh.360.cn
@@ -52205,7 +52028,6 @@ https://doh.18bit.cn/dns-query
 [/jiashejianyan.com/]tls://1.12.12.12 https://doh.360.cn
 [/jiashengguangdian.com/]tls://1.12.12.12 https://doh.360.cn
 [/jiashida5618.com/]tls://1.12.12.12 https://doh.360.cn
-[/jiashiguoji168.com/]tls://1.12.12.12 https://doh.360.cn
 [/jiashuangkuaizi.com/]tls://1.12.12.12 https://doh.360.cn
 [/jiashuba.com/]tls://1.12.12.12 https://doh.360.cn
 [/jiashule.com/]tls://1.12.12.12 https://doh.360.cn
@@ -55292,6 +55114,7 @@ https://doh.18bit.cn/dns-query
 [/jxiaolan.com/]tls://1.12.12.12 https://doh.360.cn
 [/jxic.com/]tls://1.12.12.12 https://doh.360.cn
 [/jximage.com/]tls://1.12.12.12 https://doh.360.cn
+[/jxinplay.com/]tls://1.12.12.12 https://doh.360.cn
 [/jxjatv.com/]tls://1.12.12.12 https://doh.360.cn
 [/jxjdgy.com/]tls://1.12.12.12 https://doh.360.cn
 [/jxjee.com/]tls://1.12.12.12 https://doh.360.cn
@@ -59311,7 +59134,6 @@ https://doh.18bit.cn/dns-query
 [/lhh.la/]tls://1.12.12.12 https://doh.360.cn
 [/lhhy.net/]tls://1.12.12.12 https://doh.360.cn
 [/lhihg.com/]tls://1.12.12.12 https://doh.360.cn
-[/lhjol.com/]tls://1.12.12.12 https://doh.360.cn
 [/lhjy.net/]tls://1.12.12.12 https://doh.360.cn
 [/lhjyw.vip/]tls://1.12.12.12 https://doh.360.cn
 [/lhjzlw.com/]tls://1.12.12.12 https://doh.360.cn
@@ -63873,7 +63695,6 @@ https://doh.18bit.cn/dns-query
 [/mianzhouhotel.com/]tls://1.12.12.12 https://doh.360.cn
 [/miao15777790078.com/]tls://1.12.12.12 https://doh.360.cn
 [/miaobe.com/]tls://1.12.12.12 https://doh.360.cn
-[/miaobige.com/]tls://1.12.12.12 https://doh.360.cn
 [/miaoche.com/]tls://1.12.12.12 https://doh.360.cn
 [/miaocode.com/]tls://1.12.12.12 https://doh.360.cn
 [/miaodiyun.com/]tls://1.12.12.12 https://doh.360.cn
@@ -63946,7 +63767,6 @@ https://doh.18bit.cn/dns-query
 [/michoi.com/]tls://1.12.12.12 https://doh.360.cn
 [/michong.com/]tls://1.12.12.12 https://doh.360.cn
 [/michplay.com/]tls://1.12.12.12 https://doh.360.cn
-[/miclle.com/]tls://1.12.12.12 https://doh.360.cn
 [/mico.io/]tls://1.12.12.12 https://doh.360.cn
 [/micode.net/]tls://1.12.12.12 https://doh.360.cn
 [/micoe.com/]tls://1.12.12.12 https://doh.360.cn
@@ -64787,6 +64607,7 @@ https://doh.18bit.cn/dns-query
 [/mocache.com/]tls://1.12.12.12 https://doh.360.cn
 [/mocafilm.com/]tls://1.12.12.12 https://doh.360.cn
 [/mocartoon.com/]tls://1.12.12.12 https://doh.360.cn
+[/mocdn.net/]tls://1.12.12.12 https://doh.360.cn
 [/mochafengbao.com/]tls://1.12.12.12 https://doh.360.cn
 [/mochateam.com/]tls://1.12.12.12 https://doh.360.cn
 [/mochi.website/]tls://1.12.12.12 https://doh.360.cn
@@ -65917,7 +65738,6 @@ https://doh.18bit.cn/dns-query
 [/myouhua.com/]tls://1.12.12.12 https://doh.360.cn
 [/myouth.net/]tls://1.12.12.12 https://doh.360.cn
 [/myp17.com/]tls://1.12.12.12 https://doh.360.cn
-[/myp2pch.net/]tls://1.12.12.12 https://doh.360.cn
 [/mypaas.com/]tls://1.12.12.12 https://doh.360.cn
 [/myparallelstory.com/]tls://1.12.12.12 https://doh.360.cn
 [/mypcrun.com/]tls://1.12.12.12 https://doh.360.cn
@@ -66777,7 +66597,6 @@ https://doh.18bit.cn/dns-query
 [/netianshannu.com/]tls://1.12.12.12 https://doh.360.cn
 [/netiler.com/]tls://1.12.12.12 https://doh.360.cn
 [/netinfi.net/]tls://1.12.12.12 https://doh.360.cn
-[/netingcn.com/]tls://1.12.12.12 https://doh.360.cn
 [/netitest.com/]tls://1.12.12.12 https://doh.360.cn
 [/netkao.com/]tls://1.12.12.12 https://doh.360.cn
 [/netman123.com/]tls://1.12.12.12 https://doh.360.cn
@@ -68404,7 +68223,6 @@ https://doh.18bit.cn/dns-query
 [/nowtop.net/]tls://1.12.12.12 https://doh.360.cn
 [/nowxz.com/]tls://1.12.12.12 https://doh.360.cn
 [/noxgroup.com/]tls://1.12.12.12 https://doh.360.cn
-[/noxpadelsale.com/]tls://1.12.12.12 https://doh.360.cn
 [/noxxxx.com/]tls://1.12.12.12 https://doh.360.cn
 [/noyes88.com/]tls://1.12.12.12 https://doh.360.cn
 [/np176.com/]tls://1.12.12.12 https://doh.360.cn
@@ -68520,6 +68338,7 @@ https://doh.18bit.cn/dns-query
 [/nswyun.com/]tls://1.12.12.12 https://doh.360.cn
 [/nswzs.com/]tls://1.12.12.12 https://doh.360.cn
 [/nsxdns.com/]tls://1.12.12.12 https://doh.360.cn
+[/nsxdns.net/]tls://1.12.12.12 https://doh.360.cn
 [/nsxww.com/]tls://1.12.12.12 https://doh.360.cn
 [/nsydt.com/]tls://1.12.12.12 https://doh.360.cn
 [/nsynu.com/]tls://1.12.12.12 https://doh.360.cn
@@ -69055,7 +68874,6 @@ https://doh.18bit.cn/dns-query
 [/oildigital.com/]tls://1.12.12.12 https://doh.360.cn
 [/oilepay.com/]tls://1.12.12.12 https://doh.360.cn
 [/oilmooc.com/]tls://1.12.12.12 https://doh.360.cn
-[/oinbag.com/]tls://1.12.12.12 https://doh.360.cn
 [/oincp.com/]tls://1.12.12.12 https://doh.360.cn
 [/oinva5yl.com/]tls://1.12.12.12 https://doh.360.cn
 [/oioidesign.com/]tls://1.12.12.12 https://doh.360.cn
@@ -69736,7 +69554,6 @@ https://doh.18bit.cn/dns-query
 [/ouchengzl.com/]tls://1.12.12.12 https://doh.360.cn
 [/oucode.com/]tls://1.12.12.12 https://doh.360.cn
 [/oudapay.com/]tls://1.12.12.12 https://doh.360.cn
-[/oudas.tech/]tls://1.12.12.12 https://doh.360.cn
 [/oudianyun.com/]tls://1.12.12.12 https://doh.360.cn
 [/oufa-travel.com/]tls://1.12.12.12 https://doh.360.cn
 [/oufengblog.com/]tls://1.12.12.12 https://doh.360.cn
@@ -72036,7 +71853,6 @@ https://doh.18bit.cn/dns-query
 [/putian508.com/]tls://1.12.12.12 https://doh.360.cn
 [/putonsoft.com/]tls://1.12.12.12 https://doh.360.cn
 [/putop.net/]tls://1.12.12.12 https://doh.360.cn
-[/puusa.net/]tls://1.12.12.12 https://doh.360.cn
 [/puwenlong.com/]tls://1.12.12.12 https://doh.360.cn
 [/puworld.com/]tls://1.12.12.12 https://doh.360.cn
 [/puxiang.com/]tls://1.12.12.12 https://doh.360.cn
@@ -72238,7 +72054,6 @@ https://doh.18bit.cn/dns-query
 [/qbdgame.com/]tls://1.12.12.12 https://doh.360.cn
 [/qbgxl.com/]tls://1.12.12.12 https://doh.360.cn
 [/qbide.com/]tls://1.12.12.12 https://doh.360.cn
-[/qbihui.com/]tls://1.12.12.12 https://doh.360.cn
 [/qbitai.com/]tls://1.12.12.12 https://doh.360.cn
 [/qbj.cc/]tls://1.12.12.12 https://doh.360.cn
 [/qbjrxs.com/]tls://1.12.12.12 https://doh.360.cn
@@ -73714,7 +73529,6 @@ https://doh.18bit.cn/dns-query
 [/qq1398.com/]tls://1.12.12.12 https://doh.360.cn
 [/qq163.cc/]tls://1.12.12.12 https://doh.360.cn
 [/qq163.com/]tls://1.12.12.12 https://doh.360.cn
-[/qq190.com/]tls://1.12.12.12 https://doh.360.cn
 [/qq190.net/]tls://1.12.12.12 https://doh.360.cn
 [/qq260.com/]tls://1.12.12.12 https://doh.360.cn
 [/qq2tdd0xx.com/]tls://1.12.12.12 https://doh.360.cn
@@ -73839,7 +73653,6 @@ https://doh.18bit.cn/dns-query
 [/qqwebapp.com/]tls://1.12.12.12 https://doh.360.cn
 [/qqwiki.com/]tls://1.12.12.12 https://doh.360.cn
 [/qqwinner.com/]tls://1.12.12.12 https://doh.360.cn
-[/qqwjx.com/]tls://1.12.12.12 https://doh.360.cn
 [/qqwmba.net/]tls://1.12.12.12 https://doh.360.cn
 [/qqwmly.com/]tls://1.12.12.12 https://doh.360.cn
 [/qqwwr.com/]tls://1.12.12.12 https://doh.360.cn
@@ -74659,7 +74472,6 @@ https://doh.18bit.cn/dns-query
 [/qykh2009.com/]tls://1.12.12.12 https://doh.360.cn
 [/qykjedu.com/]tls://1.12.12.12 https://doh.360.cn
 [/qymdb.com/]tls://1.12.12.12 https://doh.360.cn
-[/qymgc.com/]tls://1.12.12.12 https://doh.360.cn
 [/qypaizhuo.com/]tls://1.12.12.12 https://doh.360.cn
 [/qyrb.com/]tls://1.12.12.12 https://doh.360.cn
 [/qyrcrs.com/]tls://1.12.12.12 https://doh.360.cn
@@ -75957,6 +75769,7 @@ https://doh.18bit.cn/dns-query
 [/rotora-china.com/]tls://1.12.12.12 https://doh.360.cn
 [/rotorgroup.com/]tls://1.12.12.12 https://doh.360.cn
 [/rouding.com/]tls://1.12.12.12 https://doh.360.cn
+[/roudns.com/]tls://1.12.12.12 https://doh.360.cn
 [/rouexdmv.com/]tls://1.12.12.12 https://doh.360.cn
 [/roujiaosuo.com/]tls://1.12.12.12 https://doh.360.cn
 [/roukabz.com/]tls://1.12.12.12 https://doh.360.cn
@@ -76032,7 +75845,6 @@ https://doh.18bit.cn/dns-query
 [/rrxf.online/]tls://1.12.12.12 https://doh.360.cn
 [/rrxiu.cc/]tls://1.12.12.12 https://doh.360.cn
 [/rrxiu.me/]tls://1.12.12.12 https://doh.360.cn
-[/rrxiu.net/]tls://1.12.12.12 https://doh.360.cn
 [/rrzu.com/]tls://1.12.12.12 https://doh.360.cn
 [/rrzuji.com/]tls://1.12.12.12 https://doh.360.cn
 [/rrzwl.com/]tls://1.12.12.12 https://doh.360.cn
@@ -78326,7 +78138,6 @@ https://doh.18bit.cn/dns-query
 [/sfadx.com/]tls://1.12.12.12 https://doh.360.cn
 [/sfair.com/]tls://1.12.12.12 https://doh.360.cn
 [/sfata.com/]tls://1.12.12.12 https://doh.360.cn
-[/sfb-100.com/]tls://1.12.12.12 https://doh.360.cn
 [/sfbest.com/]tls://1.12.12.12 https://doh.360.cn
 [/sfbuy.com/]tls://1.12.12.12 https://doh.360.cn
 [/sfccn.com/]tls://1.12.12.12 https://doh.360.cn
@@ -79420,7 +79231,6 @@ https://doh.18bit.cn/dns-query
 [/shhella.com/]tls://1.12.12.12 https://doh.360.cn
 [/shhenghesh.com/]tls://1.12.12.12 https://doh.360.cn
 [/shheywow.com/]tls://1.12.12.12 https://doh.360.cn
-[/shhezhenzszy.com/]tls://1.12.12.12 https://doh.360.cn
 [/shhic.com/]tls://1.12.12.12 https://doh.360.cn
 [/shhigher.com/]tls://1.12.12.12 https://doh.360.cn
 [/shhkcc.com/]tls://1.12.12.12 https://doh.360.cn
@@ -80780,7 +80590,6 @@ https://doh.18bit.cn/dns-query
 [/sillydong.com/]tls://1.12.12.12 https://doh.360.cn
 [/siloon.com/]tls://1.12.12.12 https://doh.360.cn
 [/silucar.com/]tls://1.12.12.12 https://doh.360.cn
-[/siludao.com/]tls://1.12.12.12 https://doh.360.cn
 [/siluecai.com/]tls://1.12.12.12 https://doh.360.cn
 [/siluke.cc/]tls://1.12.12.12 https://doh.360.cn
 [/siluke.info/]tls://1.12.12.12 https://doh.360.cn
@@ -81280,7 +81089,6 @@ https://doh.18bit.cn/dns-query
 [/sjwt.net/]tls://1.12.12.12 https://doh.360.cn
 [/sjwtlm.com/]tls://1.12.12.12 https://doh.360.cn
 [/sjwx.info/]tls://1.12.12.12 https://doh.360.cn
-[/sjxinxiwang.com/]tls://1.12.12.12 https://doh.360.cn
 [/sjxqn.com/]tls://1.12.12.12 https://doh.360.cn
 [/sjxs.la/]tls://1.12.12.12 https://doh.360.cn
 [/sjxtcw.com/]tls://1.12.12.12 https://doh.360.cn
@@ -82406,7 +82214,6 @@ https://doh.18bit.cn/dns-query
 [/spcn-webfront.skypixel.com/]tls://1.12.12.12 https://doh.360.cn
 [/spcywang.com/]tls://1.12.12.12 https://doh.360.cn
 [/spdbh5.com/]tls://1.12.12.12 https://doh.360.cn
-[/spdbuser.com/]tls://1.12.12.12 https://doh.360.cn
 [/spdcat.com/]tls://1.12.12.12 https://doh.360.cn
 [/spdex.com/]tls://1.12.12.12 https://doh.360.cn
 [/spdiy.com/]tls://1.12.12.12 https://doh.360.cn
@@ -85870,7 +85677,6 @@ https://doh.18bit.cn/dns-query
 [/tcy365.com/]tls://1.12.12.12 https://doh.360.cn
 [/tcy365.net/]tls://1.12.12.12 https://doh.360.cn
 [/tcyad.com/]tls://1.12.12.12 https://doh.360.cn
-[/tcyfw.com/]tls://1.12.12.12 https://doh.360.cn
 [/tcylgslb.com/]tls://1.12.12.12 https://doh.360.cn
 [/tczj.net/]tls://1.12.12.12 https://doh.360.cn
 [/tczmled.com/]tls://1.12.12.12 https://doh.360.cn
@@ -88398,7 +88204,6 @@ https://doh.18bit.cn/dns-query
 [/trawind.com/]tls://1.12.12.12 https://doh.360.cn
 [/tre528.com/]tls://1.12.12.12 https://doh.360.cn
 [/treatgut.com/]tls://1.12.12.12 https://doh.360.cn
-[/treazr.store/]tls://1.12.12.12 https://doh.360.cn
 [/treehousesub.com/]tls://1.12.12.12 https://doh.360.cn
 [/treesir.pub/]tls://1.12.12.12 https://doh.360.cn
 [/treetwins.com/]tls://1.12.12.12 https://doh.360.cn
@@ -88608,7 +88413,6 @@ https://doh.18bit.cn/dns-query
 [/tsinghuaic.com/]tls://1.12.12.12 https://doh.360.cn
 [/tsinghuajournals.com/]tls://1.12.12.12 https://doh.360.cn
 [/tsinghuan.com/]tls://1.12.12.12 https://doh.360.cn
-[/tsinghuawoman.com/]tls://1.12.12.12 https://doh.360.cn
 [/tsinghuawuxigz.net/]tls://1.12.12.12 https://doh.360.cn
 [/tsinghydrogen.com/]tls://1.12.12.12 https://doh.360.cn
 [/tsingj.com/]tls://1.12.12.12 https://doh.360.cn
@@ -90059,7 +89863,6 @@ https://doh.18bit.cn/dns-query
 [/unlimithealth.com/]tls://1.12.12.12 https://doh.360.cn
 [/unn114.com/]tls://1.12.12.12 https://doh.360.cn
 [/unncahs.net/]tls://1.12.12.12 https://doh.360.cn
-[/unnnnn.com/]tls://1.12.12.12 https://doh.360.cn
 [/unogenius.com/]tls://1.12.12.12 https://doh.360.cn
 [/unomedicalgroup.com/]tls://1.12.12.12 https://doh.360.cn
 [/unparts.net/]tls://1.12.12.12 https://doh.360.cn
@@ -90276,7 +90079,6 @@ https://doh.18bit.cn/dns-query
 [/usidt.com/]tls://1.12.12.12 https://doh.360.cn
 [/using.club/]tls://1.12.12.12 https://doh.360.cn
 [/usingwin.com/]tls://1.12.12.12 https://doh.360.cn
-[/usitour.com/]tls://1.12.12.12 https://doh.360.cn
 [/usitrip.com/]tls://1.12.12.12 https://doh.360.cn
 [/usj.cc/]tls://1.12.12.12 https://doh.360.cn
 [/usjticketing.com/]tls://1.12.12.12 https://doh.360.cn
@@ -91021,7 +90823,6 @@ https://doh.18bit.cn/dns-query
 [/vipshop.com/]tls://1.12.12.12 https://doh.360.cn
 [/vipshopyao.com/]tls://1.12.12.12 https://doh.360.cn
 [/vipshou.com/]tls://1.12.12.12 https://doh.360.cn
-[/vipsinaapp.com/]tls://1.12.12.12 https://doh.360.cn
 [/vipskill.com/]tls://1.12.12.12 https://doh.360.cn
 [/vipslib.com/]tls://1.12.12.12 https://doh.360.cn
 [/vipsmt.com/]tls://1.12.12.12 https://doh.360.cn
@@ -91920,7 +91721,6 @@ https://doh.18bit.cn/dns-query
 [/wangchujiang.com/]tls://1.12.12.12 https://doh.360.cn
 [/wangchunsheng.com/]tls://1.12.12.12 https://doh.360.cn
 [/wangcms.com/]tls://1.12.12.12 https://doh.360.cn
-[/wangdafeed.com/]tls://1.12.12.12 https://doh.360.cn
 [/wangdahn.com/]tls://1.12.12.12 https://doh.360.cn
 [/wangdai114.com/]tls://1.12.12.12 https://doh.360.cn
 [/wangdai555.com/]tls://1.12.12.12 https://doh.360.cn
@@ -94034,7 +93834,6 @@ https://doh.18bit.cn/dns-query
 [/wintxt.com/]tls://1.12.12.12 https://doh.360.cn
 [/winvk.com/]tls://1.12.12.12 https://doh.360.cn
 [/winvod.com/]tls://1.12.12.12 https://doh.360.cn
-[/winvvv.com/]tls://1.12.12.12 https://doh.360.cn
 [/winwebmail.com/]tls://1.12.12.12 https://doh.360.cn
 [/winwin-co.com/]tls://1.12.12.12 https://doh.360.cn
 [/winwin-hotel.com/]tls://1.12.12.12 https://doh.360.cn
@@ -94265,7 +94064,6 @@ https://doh.18bit.cn/dns-query
 [/wlnh.net/]tls://1.12.12.12 https://doh.360.cn
 [/wlnjsb.com/]tls://1.12.12.12 https://doh.360.cn
 [/wlnmp.com/]tls://1.12.12.12 https://doh.360.cn
-[/wlnnosu.xyz/]tls://1.12.12.12 https://doh.360.cn
 [/wlol.com/]tls://1.12.12.12 https://doh.360.cn
 [/wlphp.com/]tls://1.12.12.12 https://doh.360.cn
 [/wlplove.com/]tls://1.12.12.12 https://doh.360.cn
@@ -97367,7 +97165,6 @@ https://doh.18bit.cn/dns-query
 [/xima.tv/]tls://1.12.12.12 https://doh.360.cn
 [/ximalaya.com/]tls://1.12.12.12 https://doh.360.cn
 [/ximalaya.fm/]tls://1.12.12.12 https://doh.360.cn
-[/ximalaya.men/]tls://1.12.12.12 https://doh.360.cn
 [/ximalaya.tv/]tls://1.12.12.12 https://doh.360.cn
 [/ximalayadata.com/]tls://1.12.12.12 https://doh.360.cn
 [/ximalayaos.com/]tls://1.12.12.12 https://doh.360.cn
@@ -100731,7 +100528,6 @@ https://doh.18bit.cn/dns-query
 [/ydcb.com/]tls://1.12.12.12 https://doh.360.cn
 [/ydce.com/]tls://1.12.12.12 https://doh.360.cn
 [/ydcloud.cc/]tls://1.12.12.12 https://doh.360.cn
-[/yddlgw.com/]tls://1.12.12.12 https://doh.360.cn
 [/yddsha2.com/]tls://1.12.12.12 https://doh.360.cn
 [/yddtiyu.com/]tls://1.12.12.12 https://doh.360.cn
 [/yddxkj.com/]tls://1.12.12.12 https://doh.360.cn
@@ -101546,7 +101342,6 @@ https://doh.18bit.cn/dns-query
 [/yiminw.com/]tls://1.12.12.12 https://doh.360.cn
 [/yiminyy.com/]tls://1.12.12.12 https://doh.360.cn
 [/yimisoft.com/]tls://1.12.12.12 https://doh.360.cn
-[/yimitongxue.com/]tls://1.12.12.12 https://doh.360.cn
 [/yimiyisu.com/]tls://1.12.12.12 https://doh.360.cn
 [/yimuapp.com/]tls://1.12.12.12 https://doh.360.cn
 [/yimudoor.com/]tls://1.12.12.12 https://doh.360.cn
@@ -105088,7 +104883,6 @@ https://doh.18bit.cn/dns-query
 [/zbhouse.com/]tls://1.12.12.12 https://doh.360.cn
 [/zbhuafx.com/]tls://1.12.12.12 https://doh.360.cn
 [/zbii.com/]tls://1.12.12.12 https://doh.360.cn
-[/zbinfo.net/]tls://1.12.12.12 https://doh.360.cn
 [/zbintel.com/]tls://1.12.12.12 https://doh.360.cn
 [/zbird.com/]tls://1.12.12.12 https://doh.360.cn
 [/zbisq.com/]tls://1.12.12.12 https://doh.360.cn
@@ -105841,7 +105635,6 @@ https://doh.18bit.cn/dns-query
 [/zhaiba.com/]tls://1.12.12.12 https://doh.360.cn
 [/zhaibao.vip/]tls://1.12.12.12 https://doh.360.cn
 [/zhaibian.com/]tls://1.12.12.12 https://doh.360.cn
-[/zhaidou.com/]tls://1.12.12.12 https://doh.360.cn
 [/zhaihai.com/]tls://1.12.12.12 https://doh.360.cn
 [/zhaijis.com/]tls://1.12.12.12 https://doh.360.cn
 [/zhaikexueyuan.com/]tls://1.12.12.12 https://doh.360.cn
@@ -107293,7 +107086,6 @@ https://doh.18bit.cn/dns-query
 [/zhycn.com/]tls://1.12.12.12 https://doh.360.cn
 [/zhyczx.com/]tls://1.12.12.12 https://doh.360.cn
 [/zhyd.me/]tls://1.12.12.12 https://doh.360.cn
-[/zhyg.org/]tls://1.12.12.12 https://doh.360.cn
 [/zhyi828.com/]tls://1.12.12.12 https://doh.360.cn
 [/zhylwx.vip/]tls://1.12.12.12 https://doh.360.cn
 [/zhylyy.com/]tls://1.12.12.12 https://doh.360.cn
@@ -109345,7 +109137,6 @@ https://doh.18bit.cn/dns-query
 [/zykj0668.com/]tls://1.12.12.12 https://doh.360.cn
 [/zykjct.com/]tls://1.12.12.12 https://doh.360.cn
 [/zykjgame.com/]tls://1.12.12.12 https://doh.360.cn
-[/zykjnet.com/]tls://1.12.12.12 https://doh.360.cn
 [/zykpic.com/]tls://1.12.12.12 https://doh.360.cn
 [/zyktech.com/]tls://1.12.12.12 https://doh.360.cn
 [/zykths.com/]tls://1.12.12.12 https://doh.360.cn
@@ -109790,3 +109581,115 @@ https://doh.18bit.cn/dns-query
 [/www.apple.com.edgekey.net.globalredir.akadns.net/]tls://1.12.12.12 https://doh.360.cn
 [/www.apple.com/]tls://1.12.12.12 https://doh.360.cn
 [/xp.apple.com/]tls://1.12.12.12 https://doh.360.cn
+[/265.com/]tls://1.12.12.12 https://doh.360.cn
+[/2mdn-cn.net/]tls://1.12.12.12 https://doh.360.cn
+[/2mdn.net/]tls://1.12.12.12 https://doh.360.cn
+[/admob-cn.com/]tls://1.12.12.12 https://doh.360.cn
+[/adservice.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/app-analytics-services.com/]tls://1.12.12.12 https://doh.360.cn
+[/app-measurement-cn.com/]tls://1.12.12.12 https://doh.360.cn
+[/app-measurement.com/]tls://1.12.12.12 https://doh.360.cn
+[/apps5.oingo.com/]tls://1.12.12.12 https://doh.360.cn
+[/avail.googleflights.net/]tls://1.12.12.12 https://doh.360.cn
+[/beacons.gcp.gvt2.com/]tls://1.12.12.12 https://doh.360.cn
+[/beacons.gvt2.com/]tls://1.12.12.12 https://doh.360.cn
+[/beacons2.gvt2.com/]tls://1.12.12.12 https://doh.360.cn
+[/beacons3.gvt2.com/]tls://1.12.12.12 https://doh.360.cn
+[/c.admob.com/]tls://1.12.12.12 https://doh.360.cn
+[/c.android.clients.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/c.pki.goog/]tls://1.12.12.12 https://doh.360.cn
+[/cache-management-prod.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/cache.pack.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/checkin.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
+[/clickserve.cc-dt.com/]tls://1.12.12.12 https://doh.360.cn
+[/clickserve.dartsearch.net/]tls://1.12.12.12 https://doh.360.cn
+[/clickserver.googleads.com/]tls://1.12.12.12 https://doh.360.cn
+[/clientservices.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
+[/cn.widevine.com/]tls://1.12.12.12 https://doh.360.cn
+[/connectivitycheck.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
+[/crashlyticsreports-pa.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
+[/crl.pki.goog/]tls://1.12.12.12 https://doh.360.cn
+[/csi.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
+[/dartsearch-cn.net/]tls://1.12.12.12 https://doh.360.cn
+[/dg-meta.video.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/dl.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/dl.l.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/doubleclick-cn.net/]tls://1.12.12.12 https://doh.360.cn
+[/doubleclick.net/]tls://1.12.12.12 https://doh.360.cn
+[/download.mlcc.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/download.tensorflow.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/firebase-settings.crashlytics.com/]tls://1.12.12.12 https://doh.360.cn
+[/fontfiles.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
+[/fonts.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
+[/fonts.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
+[/g0.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
+[/g1.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
+[/g2.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
+[/g3.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
+[/gonglchuangl.net/]tls://1.12.12.12 https://doh.360.cn
+[/gongyichuangyi.net/]tls://1.12.12.12 https://doh.360.cn
+[/google-analytics-cn.com/]tls://1.12.12.12 https://doh.360.cn
+[/google-analytics.com/]tls://1.12.12.12 https://doh.360.cn
+[/googleadservices-cn.com/]tls://1.12.12.12 https://doh.360.cn
+[/googleadservices.com/]tls://1.12.12.12 https://doh.360.cn
+[/googleanalytics.com/]tls://1.12.12.12 https://doh.360.cn
+[/googleapis-cn.com/]tls://1.12.12.12 https://doh.360.cn
+[/googleapps-cn.com/]tls://1.12.12.12 https://doh.360.cn
+[/googleflights-cn.net/]tls://1.12.12.12 https://doh.360.cn
+[/googleoptimize-cn.com/]tls://1.12.12.12 https://doh.360.cn
+[/googleoptimize.com/]tls://1.12.12.12 https://doh.360.cn
+[/googlesyndication-cn.com/]tls://1.12.12.12 https://doh.360.cn
+[/googlesyndication.com/]tls://1.12.12.12 https://doh.360.cn
+[/googletagmanager-cn.com/]tls://1.12.12.12 https://doh.360.cn
+[/googletagmanager.com/]tls://1.12.12.12 https://doh.360.cn
+[/googletagservices-cn.com/]tls://1.12.12.12 https://doh.360.cn
+[/googletagservices.com/]tls://1.12.12.12 https://doh.360.cn
+[/googletraveladservices-cn.com/]tls://1.12.12.12 https://doh.360.cn
+[/googletraveladservices.com/]tls://1.12.12.12 https://doh.360.cn
+[/googlevads-cn.com/]tls://1.12.12.12 https://doh.360.cn
+[/gstatic-cn.com/]tls://1.12.12.12 https://doh.360.cn
+[/gstaticadssl.l.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/gtm.oasisfeng.com/]tls://1.12.12.12 https://doh.360.cn
+[/gvt1-cn.com/]tls://1.12.12.12 https://doh.360.cn
+[/gvt2-cn.com/]tls://1.12.12.12 https://doh.360.cn
+[/imasdk.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
+[/ocsp.pki.goog/]tls://1.12.12.12 https://doh.360.cn
+[/pagead-googlehosted.l.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/performanceparameters.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
+[/pki-goog.l.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/prod-controlbe.floonet.goog/]tls://1.12.12.12 https://doh.360.cn
+[/prod-databe.floonet.goog/]tls://1.12.12.12 https://doh.360.cn
+[/prod.databe.floonet.goog/]tls://1.12.12.12 https://doh.360.cn
+[/qiao-cn.com/]tls://1.12.12.12 https://doh.360.cn
+[/qpx.googleflights.net/]tls://1.12.12.12 https://doh.360.cn
+[/recaptcha-cn.net/]tls://1.12.12.12 https://doh.360.cn
+[/recaptcha.net/]tls://1.12.12.12 https://doh.360.cn
+[/redirector.bdn.dev/]tls://1.12.12.12 https://doh.360.cn
+[/redirector.c.chat.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/redirector.c.mail.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/redirector.c.pack.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/redirector.c.play.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/redirector.c.youtubeeducation.com/]tls://1.12.12.12 https://doh.360.cn
+[/redirector.gcpcdn.gvt1.com/]tls://1.12.12.12 https://doh.360.cn
+[/redirector.gvt1.com/]tls://1.12.12.12 https://doh.360.cn
+[/redirector.offline-maps.gvt1.com/]tls://1.12.12.12 https://doh.360.cn
+[/redirector.snap.gvt1.com/]tls://1.12.12.12 https://doh.360.cn
+[/redirector.xn--ngstr-lra8j.com/]tls://1.12.12.12 https://doh.360.cn
+[/safebrowsing-cache.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/safebrowsing.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
+[/service.urchin.com/]tls://1.12.12.12 https://doh.360.cn
+[/ssl-google-analytics.l.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/ssl.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
+[/staging-controlbe.floonet.goog/]tls://1.12.12.12 https://doh.360.cn
+[/staging-databe.floonet.goog/]tls://1.12.12.12 https://doh.360.cn
+[/staging.databe.floonet.goog/]tls://1.12.12.12 https://doh.360.cn
+[/tac.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
+[/tools.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/update.crashlytics.com/]tls://1.12.12.12 https://doh.360.cn
+[/update.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
+[/wear.googleapis.com/]tls://1.12.12.12 https://doh.360.cn
+[/www-google-analytics.l.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/www-googletagmanager.l.google.com/]tls://1.12.12.12 https://doh.360.cn
+[/www.destinationurl.com/]tls://1.12.12.12 https://doh.360.cn
+[/www.gstatic.com/]tls://1.12.12.12 https://doh.360.cn
+[/www.pxcc.com/]tls://1.12.12.12 https://doh.360.cn
